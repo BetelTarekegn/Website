@@ -1,0 +1,20 @@
+.demo1{
+    background-color: rgba(83, 128, 0, 0.705);
+    color: whitesmoke;
+    font-weight: bolder;
+    font-size: 20px;
+    font-style: italic;
+    font-variant: small-caps;
+    border-radius: 10px;
+    box-shadow: 10px 10px 5px gray;
+}
+.demo2{
+    background-color:rgb(208, 255, 0);
+    color: whitesmoke;
+    font-weight: bolder;
+    font-size: 20px;
+    font-style: italic;
+    font-variant: small-caps;
+    border-radius: 10px;
+    box-shadow: 10px 10px 5px gray;
+}
